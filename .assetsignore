@@ -1,0 +1,11 @@
+node_modules
+.wrangler
+.git
+.assetsignore
+wrangler.jsonc
+package.json
+package-lock.json
+worker.js
+server.mjs
+HUONG DAN*.txt
+images/sanpham/DANH SACH ANH.txt

@@ -1,0 +1,126 @@
+CÁCH THAY HÌNH VẼ BẰNG ẢNH THẬT HOẶC ẢNH AI
+
+1. Chụp ảnh sản phẩm, hoặc dán câu lệnh bên dưới vào công cụ tạo ảnh AI (ví dụ Gemini, ChatGPT).
+2. Lưu ảnh đúng TÊN FILE ghi trước mỗi câu lệnh, định dạng JPG hoặc PNG, tỷ lệ dọc 3:4.
+3. Chép vào chính thư mục này (images/sanpham/), rồi nhấn Ctrl + F5 trên web.
+
+Nên làm ảnh màu đầu tiên của mỗi món trước (có dấu *). Màu khác chưa có ảnh sẽ tạm hiện ảnh màu chính.
+Windows: bật "File name extensions" để tránh file bị đặt thành .jpg.jpg
+Ảnh AI chỉ để minh họa: khi bán thật, ảnh phải đúng với sản phẩm khách nhận được.
+
+=== Quần Ống Suông Nâu ===
+* quan-suong-nau.jpg
+  Ảnh chụp thương mại điện tử chân thực: quần dài ống suông, lưng cao, vải kaki mềm, màu nâu đậm, người mẫu nữ Việt Nam trưởng thành khoảng 22 tuổi mặc, đứng thẳng, thấy trọn món đồ, nền kem trắng ngà trơn, ánh sáng tự nhiên mềm, phong cách tối giản, tỷ lệ dọc 3:4, không chữ, không logo.
+  quan-suong-kem.jpg
+  Ảnh chụp thương mại điện tử chân thực: quần dài ống suông, lưng cao, vải kaki mềm, màu kem ngà, người mẫu nữ Việt Nam trưởng thành khoảng 22 tuổi mặc, đứng thẳng, thấy trọn món đồ, nền kem trắng ngà trơn, ánh sáng tự nhiên mềm, phong cách tối giản, tỷ lệ dọc 3:4, không chữ, không logo.
+  quan-suong-den.jpg
+  Ảnh chụp thương mại điện tử chân thực: quần dài ống suông, lưng cao, vải kaki mềm, màu đen than, người mẫu nữ Việt Nam trưởng thành khoảng 22 tuổi mặc, đứng thẳng, thấy trọn món đồ, nền kem trắng ngà trơn, ánh sáng tự nhiên mềm, phong cách tối giản, tỷ lệ dọc 3:4, không chữ, không logo.
+
+=== Quần Jeans Ống Rộng ===
+* jeans-rong-denim.jpg
+  Ảnh chụp thương mại điện tử chân thực: quần jeans ống rộng, lưng cao, màu xanh denim, người mẫu nữ Việt Nam trưởng thành khoảng 22 tuổi mặc, đứng thẳng, thấy trọn món đồ, nền kem trắng ngà trơn, ánh sáng tự nhiên mềm, phong cách tối giản, tỷ lệ dọc 3:4, không chữ, không logo.
+  jeans-rong-den.jpg
+  Ảnh chụp thương mại điện tử chân thực: quần jeans ống rộng, lưng cao, màu đen than, người mẫu nữ Việt Nam trưởng thành khoảng 22 tuổi mặc, đứng thẳng, thấy trọn món đồ, nền kem trắng ngà trơn, ánh sáng tự nhiên mềm, phong cách tối giản, tỷ lệ dọc 3:4, không chữ, không logo.
+
+=== Quần Tây Lưng Cao ===
+* quan-tay-den.jpg
+  Ảnh chụp thương mại điện tử chân thực: quần tây lưng cao, có đường ly, màu đen than, người mẫu nữ Việt Nam trưởng thành khoảng 22 tuổi mặc, đứng thẳng, thấy trọn món đồ, nền kem trắng ngà trơn, ánh sáng tự nhiên mềm, phong cách tối giản, tỷ lệ dọc 3:4, không chữ, không logo.
+  quan-tay-kem.jpg
+  Ảnh chụp thương mại điện tử chân thực: quần tây lưng cao, có đường ly, màu kem ngà, người mẫu nữ Việt Nam trưởng thành khoảng 22 tuổi mặc, đứng thẳng, thấy trọn món đồ, nền kem trắng ngà trơn, ánh sáng tự nhiên mềm, phong cách tối giản, tỷ lệ dọc 3:4, không chữ, không logo.
+  quan-tay-nau.jpg
+  Ảnh chụp thương mại điện tử chân thực: quần tây lưng cao, có đường ly, màu nâu đậm, người mẫu nữ Việt Nam trưởng thành khoảng 22 tuổi mặc, đứng thẳng, thấy trọn món đồ, nền kem trắng ngà trơn, ánh sáng tự nhiên mềm, phong cách tối giản, tỷ lệ dọc 3:4, không chữ, không logo.
+
+=== Quần Short Linen ===
+* short-linen-kem.jpg
+  Ảnh chụp thương mại điện tử chân thực: quần short linen lưng cao, màu kem ngà, người mẫu nữ Việt Nam trưởng thành khoảng 22 tuổi mặc, đứng thẳng, thấy trọn món đồ, nền kem trắng ngà trơn, ánh sáng tự nhiên mềm, phong cách tối giản, tỷ lệ dọc 3:4, không chữ, không logo.
+  short-linen-dao.jpg
+  Ảnh chụp thương mại điện tử chân thực: quần short linen lưng cao, màu hồng đào, người mẫu nữ Việt Nam trưởng thành khoảng 22 tuổi mặc, đứng thẳng, thấy trọn món đồ, nền kem trắng ngà trơn, ánh sáng tự nhiên mềm, phong cách tối giản, tỷ lệ dọc 3:4, không chữ, không logo.
+  short-linen-reu.jpg
+  Ảnh chụp thương mại điện tử chân thực: quần short linen lưng cao, màu xanh rêu, người mẫu nữ Việt Nam trưởng thành khoảng 22 tuổi mặc, đứng thẳng, thấy trọn món đồ, nền kem trắng ngà trơn, ánh sáng tự nhiên mềm, phong cách tối giản, tỷ lệ dọc 3:4, không chữ, không logo.
+
+=== Váy Mini Hai Dây Đào ===
+* vay-hai-day-dao.jpg
+  Ảnh chụp thương mại điện tử chân thực: váy mini hai dây mảnh, vải satin, tùng xòe nhẹ, màu hồng đào, người mẫu nữ Việt Nam trưởng thành khoảng 22 tuổi mặc, đứng thẳng, thấy trọn món đồ, nền kem trắng ngà trơn, ánh sáng tự nhiên mềm, phong cách tối giản, tỷ lệ dọc 3:4, không chữ, không logo.
+  vay-hai-day-berry.jpg
+  Ảnh chụp thương mại điện tử chân thực: váy mini hai dây mảnh, vải satin, tùng xòe nhẹ, màu đỏ berry, người mẫu nữ Việt Nam trưởng thành khoảng 22 tuổi mặc, đứng thẳng, thấy trọn món đồ, nền kem trắng ngà trơn, ánh sáng tự nhiên mềm, phong cách tối giản, tỷ lệ dọc 3:4, không chữ, không logo.
+  vay-hai-day-den.jpg
+  Ảnh chụp thương mại điện tử chân thực: váy mini hai dây mảnh, vải satin, tùng xòe nhẹ, màu đen than, người mẫu nữ Việt Nam trưởng thành khoảng 22 tuổi mặc, đứng thẳng, thấy trọn món đồ, nền kem trắng ngà trơn, ánh sáng tự nhiên mềm, phong cách tối giản, tỷ lệ dọc 3:4, không chữ, không logo.
+
+=== Đầm Sơ Mi Thắt Eo ===
+* dam-so-mi-reu.jpg
+  Ảnh chụp thương mại điện tử chân thực: đầm sơ mi dáng midi, cổ bẻ, có đai eo, màu xanh rêu, người mẫu nữ Việt Nam trưởng thành khoảng 22 tuổi mặc, đứng thẳng, thấy trọn món đồ, nền kem trắng ngà trơn, ánh sáng tự nhiên mềm, phong cách tối giản, tỷ lệ dọc 3:4, không chữ, không logo.
+  dam-so-mi-kem.jpg
+  Ảnh chụp thương mại điện tử chân thực: đầm sơ mi dáng midi, cổ bẻ, có đai eo, màu kem ngà, người mẫu nữ Việt Nam trưởng thành khoảng 22 tuổi mặc, đứng thẳng, thấy trọn món đồ, nền kem trắng ngà trơn, ánh sáng tự nhiên mềm, phong cách tối giản, tỷ lệ dọc 3:4, không chữ, không logo.
+  dam-so-mi-denim.jpg
+  Ảnh chụp thương mại điện tử chân thực: đầm sơ mi dáng midi, cổ bẻ, có đai eo, màu xanh denim, người mẫu nữ Việt Nam trưởng thành khoảng 22 tuổi mặc, đứng thẳng, thấy trọn món đồ, nền kem trắng ngà trơn, ánh sáng tự nhiên mềm, phong cách tối giản, tỷ lệ dọc 3:4, không chữ, không logo.
+
+=== Áo Thun Baby Tee ===
+* baby-tee-kem.jpg
+  Ảnh chụp thương mại điện tử chân thực: áo thun baby tee ôm, cổ tròn, tay ngắn, màu kem ngà, người mẫu nữ Việt Nam trưởng thành khoảng 22 tuổi mặc, đứng thẳng, thấy trọn món đồ, nền kem trắng ngà trơn, ánh sáng tự nhiên mềm, phong cách tối giản, tỷ lệ dọc 3:4, không chữ, không logo.
+  baby-tee-dao.jpg
+  Ảnh chụp thương mại điện tử chân thực: áo thun baby tee ôm, cổ tròn, tay ngắn, màu hồng đào, người mẫu nữ Việt Nam trưởng thành khoảng 22 tuổi mặc, đứng thẳng, thấy trọn món đồ, nền kem trắng ngà trơn, ánh sáng tự nhiên mềm, phong cách tối giản, tỷ lệ dọc 3:4, không chữ, không logo.
+  baby-tee-berry.jpg
+  Ảnh chụp thương mại điện tử chân thực: áo thun baby tee ôm, cổ tròn, tay ngắn, màu đỏ berry, người mẫu nữ Việt Nam trưởng thành khoảng 22 tuổi mặc, đứng thẳng, thấy trọn món đồ, nền kem trắng ngà trơn, ánh sáng tự nhiên mềm, phong cách tối giản, tỷ lệ dọc 3:4, không chữ, không logo.
+  baby-tee-den.jpg
+  Ảnh chụp thương mại điện tử chân thực: áo thun baby tee ôm, cổ tròn, tay ngắn, màu đen than, người mẫu nữ Việt Nam trưởng thành khoảng 22 tuổi mặc, đứng thẳng, thấy trọn món đồ, nền kem trắng ngà trơn, ánh sáng tự nhiên mềm, phong cách tối giản, tỷ lệ dọc 3:4, không chữ, không logo.
+
+=== Sơ Mi Lụa Cổ Nơ ===
+* so-mi-no-kem.jpg
+  Ảnh chụp thương mại điện tử chân thực: áo sơ mi lụa cổ thắt nơ, tay dài hơi phồng, màu kem ngà, người mẫu nữ Việt Nam trưởng thành khoảng 22 tuổi mặc, đứng thẳng, thấy trọn món đồ, nền kem trắng ngà trơn, ánh sáng tự nhiên mềm, phong cách tối giản, tỷ lệ dọc 3:4, không chữ, không logo.
+  so-mi-no-dao.jpg
+  Ảnh chụp thương mại điện tử chân thực: áo sơ mi lụa cổ thắt nơ, tay dài hơi phồng, màu hồng đào, người mẫu nữ Việt Nam trưởng thành khoảng 22 tuổi mặc, đứng thẳng, thấy trọn món đồ, nền kem trắng ngà trơn, ánh sáng tự nhiên mềm, phong cách tối giản, tỷ lệ dọc 3:4, không chữ, không logo.
+  so-mi-no-denim.jpg
+  Ảnh chụp thương mại điện tử chân thực: áo sơ mi lụa cổ thắt nơ, tay dài hơi phồng, màu xanh denim, người mẫu nữ Việt Nam trưởng thành khoảng 22 tuổi mặc, đứng thẳng, thấy trọn món đồ, nền kem trắng ngà trơn, ánh sáng tự nhiên mềm, phong cách tối giản, tỷ lệ dọc 3:4, không chữ, không logo.
+
+=== Hoodie Lửng Mềm ===
+* hoodie-lung-reu.jpg
+  Ảnh chụp thương mại điện tử chân thực: áo hoodie dáng lửng, nỉ mềm, màu xanh rêu, người mẫu nữ Việt Nam trưởng thành khoảng 22 tuổi mặc, đứng thẳng, thấy trọn món đồ, nền kem trắng ngà trơn, ánh sáng tự nhiên mềm, phong cách tối giản, tỷ lệ dọc 3:4, không chữ, không logo.
+  hoodie-lung-dao.jpg
+  Ảnh chụp thương mại điện tử chân thực: áo hoodie dáng lửng, nỉ mềm, màu hồng đào, người mẫu nữ Việt Nam trưởng thành khoảng 22 tuổi mặc, đứng thẳng, thấy trọn món đồ, nền kem trắng ngà trơn, ánh sáng tự nhiên mềm, phong cách tối giản, tỷ lệ dọc 3:4, không chữ, không logo.
+  hoodie-lung-den.jpg
+  Ảnh chụp thương mại điện tử chân thực: áo hoodie dáng lửng, nỉ mềm, màu đen than, người mẫu nữ Việt Nam trưởng thành khoảng 22 tuổi mặc, đứng thẳng, thấy trọn món đồ, nền kem trắng ngà trơn, ánh sáng tự nhiên mềm, phong cách tối giản, tỷ lệ dọc 3:4, không chữ, không logo.
+
+=== Mũ Bucket Vải Canvas ===
+* mu-bucket-kem.jpg
+  Ảnh chụp thương mại điện tử chân thực: mũ bucket vải canvas, màu kem ngà, chụp cận sản phẩm đặt trên nền kem trắng ngà trơn, ánh sáng tự nhiên mềm, phong cách tối giản, tỷ lệ dọc 3:4, không chữ, không logo.
+  mu-bucket-den.jpg
+  Ảnh chụp thương mại điện tử chân thực: mũ bucket vải canvas, màu đen than, chụp cận sản phẩm đặt trên nền kem trắng ngà trơn, ánh sáng tự nhiên mềm, phong cách tối giản, tỷ lệ dọc 3:4, không chữ, không logo.
+  mu-bucket-berry.jpg
+  Ảnh chụp thương mại điện tử chân thực: mũ bucket vải canvas, màu đỏ berry, chụp cận sản phẩm đặt trên nền kem trắng ngà trơn, ánh sáng tự nhiên mềm, phong cách tối giản, tỷ lệ dọc 3:4, không chữ, không logo.
+
+=== Thắt Lưng Da Bản Nhỏ ===
+* that-lung-nau.jpg
+  Ảnh chụp thương mại điện tử chân thực: thắt lưng da bản nhỏ, khóa vàng mờ, màu nâu đậm, chụp cận sản phẩm đặt trên nền kem trắng ngà trơn, ánh sáng tự nhiên mềm, phong cách tối giản, tỷ lệ dọc 3:4, không chữ, không logo.
+  that-lung-den.jpg
+  Ảnh chụp thương mại điện tử chân thực: thắt lưng da bản nhỏ, khóa vàng mờ, màu đen than, chụp cận sản phẩm đặt trên nền kem trắng ngà trơn, ánh sáng tự nhiên mềm, phong cách tối giản, tỷ lệ dọc 3:4, không chữ, không logo.
+
+=== Kẹp Tóc Nơ Satin ===
+* kep-no-berry.jpg
+  Ảnh chụp thương mại điện tử chân thực: kẹp tóc hình nơ bằng satin, màu đỏ berry, chụp cận sản phẩm đặt trên nền kem trắng ngà trơn, ánh sáng tự nhiên mềm, phong cách tối giản, tỷ lệ dọc 3:4, không chữ, không logo.
+  kep-no-dao.jpg
+  Ảnh chụp thương mại điện tử chân thực: kẹp tóc hình nơ bằng satin, màu hồng đào, chụp cận sản phẩm đặt trên nền kem trắng ngà trơn, ánh sáng tự nhiên mềm, phong cách tối giản, tỷ lệ dọc 3:4, không chữ, không logo.
+  kep-no-den.jpg
+  Ảnh chụp thương mại điện tử chân thực: kẹp tóc hình nơ bằng satin, màu đen than, chụp cận sản phẩm đặt trên nền kem trắng ngà trơn, ánh sáng tự nhiên mềm, phong cách tối giản, tỷ lệ dọc 3:4, không chữ, không logo.
+
+=== ẢNH THAM KHẢO ĐANG GẮN TRONG BẢN DEMO ===
+Một số mẫu đang dùng ảnh thời trang tham khảo Unsplash để thay cho hình vẽ. Ảnh này KHÔNG xác nhận là đúng sản phẩm, màu hoặc chất liệu đang bán; hãy thay bằng ảnh thật trước khi nhận đơn.
+- Áo thun/short tham khảo: https://unsplash.com/photos/woman-wearing-white-t-shirt-0-xh31d5nHA
+- Quần jeans tham khảo: https://unsplash.com/photos/woman-in-black-leather-jacket-and-blue-denim-jeans-standing-beside-white-wall-RnoCSMiVNic
+- Quần dài tham khảo: https://unsplash.com/photos/woman-in-white-long-sleeve-shirt-and-white-pants-standing-BM4SZlwtRAc
+Unsplash License: https://unsplash.com/license
+
+THAY BẰNG ẢNH ĐÚNG SẢN PHẨM
+Chép ảnh JPG vào thư mục images/sanpham/ và đặt tên đúng mã, ví dụ baby-tee-kem.jpg hoặc jeans-rong-denim.jpg. Website tự ưu tiên ảnh JPG theo mã sản phẩm-màu; tải lại trang bằng Ctrl+F5.
+=== ẢNH ĐÃ ĐƯỢC GẮN TỪ KHÁCH ===
+- Đầm Sơ Mi Thắt Eo: dam-so-mi-reu.png
+- Áo Thun Baby Tee: baby-tee-kem.png
+- Váy Mini Hai Dây Đào: vay-hai-day-dao.png
+- Sơ Mi Lụa Cổ Nơ: so-mi-no-nau.png
+- Hoodie Lửng Mềm: hoodie-lung-berry.png
+- Quần Jeans Ống Rộng: jeans-rong-denim.png
+- Quần Short Linen: short-linen-kem.png
+- Quần Tây Lưng Cao: quan-tay-nau.png
+- Quần Ống Suông Nâu: quan-suong-nau.png
+- Thắt Lưng Da Bản Nhỏ: that-lung-nau.png
+- Kẹp Tóc Nơ Satin: kep-no-kem.png
+- Mũ Bucket Vải Canvas: mu-bucket-kem.png

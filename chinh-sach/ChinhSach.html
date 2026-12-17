@@ -1,0 +1,284 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chính sách &amp; Hỗ trợ — MIRA FIT</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#7E0F31',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#9E2A47',
+        'light-on-primary-container': '#FFBAC3',
+        'light-secondary': '#7D5449',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEC8BA',
+        'light-on-secondary-container': '#7A5247',
+        'light-tertiary': '#004A27',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#006437',
+        'light-on-tertiary-container': '#8BDEA5',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF9F3',
+        'light-on-background': '#1C1C18',
+        'light-surface': '#FDF9F3',
+        'light-surface-dim': '#DDDAD4',
+        'light-surface-bright': '#FDF9F3',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3ED',
+        'light-surface-container': '#F1EDE7',
+        'light-surface-container-high': '#EBE8E2',
+        'light-surface-container-highest': '#E6E2DC',
+        'light-on-surface': '#1C1C18',
+        'light-surface-variant': '#FADBDE',
+        'light-on-surface-variant': '#574144',
+        'light-outline': '#8A7174',
+        'light-outline-variant': '#DDBFC2',
+        'light-inverse-surface': '#31302D',
+        'light-inverse-on-surface': '#F4F0EA',
+        'light-inverse-primary': '#FFB2BC',
+        'dark-primary': '#FFB2BC',
+        'dark-on-primary': '#670024',
+        'dark-primary-container': '#9E2A47',
+        'dark-on-primary-container': '#FFBAC3',
+        'dark-secondary': '#EFBAAC',
+        'dark-on-secondary': '#49281E',
+        'dark-secondary-container': '#623D33',
+        'dark-on-secondary-container': '#DCA99C',
+        'dark-tertiary': '#85D8A0',
+        'dark-on-tertiary': '#00391D',
+        'dark-tertiary-container': '#006437',
+        'dark-on-tertiary-container': '#8BDEA5',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141310',
+        'dark-on-background': '#E6E2DC',
+        'dark-surface': '#141310',
+        'dark-surface-dim': '#141310',
+        'dark-surface-bright': '#3A3935',
+        'dark-surface-container-lowest': '#0F0E0B',
+        'dark-surface-container-low': '#1C1C18',
+        'dark-surface-container': '#20201C',
+        'dark-surface-container-high': '#2B2A26',
+        'dark-surface-container-highest': '#363531',
+        'dark-on-surface': '#E6E2DC',
+        'dark-surface-variant': '#574144',
+        'dark-on-surface-variant': '#DDBFC2',
+        'dark-outline': '#A58A8D',
+        'dark-outline-variant': '#574144',
+        'dark-inverse-surface': '#E6E2DC',
+        'dark-inverse-on-surface': '#31302D',
+        'dark-inverse-primary': '#A9324F',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Radio Canada Big"', 'sans-serif'],
+        'headline': ['"Radio Canada Big"', 'sans-serif'],
+        'title': ['"Alata"', 'sans-serif'],
+        'body': ['"Alata"', 'sans-serif'],
+        'label': ['"Alata"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-1px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Radio+Canada+Big:wght@500;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-screen flex flex-col">
+
+  <!-- Shared Header -->
+  <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+    <div class="max-w-[1280px] mx-auto px-4 lg:px-6 h-[72px] flex items-center justify-between gap-4">
+      <div class="flex items-center gap-6">
+        <button id="mobile-menu-btn" type="button" aria-label="Mở menu danh mục" aria-expanded="false" aria-controls="mobile-nav" class="xl:hidden inline-flex items-center justify-center w-11 h-11 rounded-full border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+        </button>
+        <a href="../trang-chu/TrangChu.html" class="flex items-center gap-2 shrink-0">
+          <span class="w-3 h-3 rounded-full bg-light-primary inline-block" aria-hidden="true"></span>
+          <span class="font-headline text-headline-sm text-light-on-surface tracking-tight" data-design-text-token="headline-sm">MIRA FIT</span>
+        </a>
+        <nav aria-label="Danh mục chính" class="hidden xl:flex items-center gap-4">
+          <a href="../danh-sach-san-pham/DanhSachSanPham.html?dip=hang-ngay" class="whitespace-nowrap font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change">Hằng ngày</a>
+          <a href="../danh-sach-san-pham/DanhSachSanPham.html?dip=di-choi" class="whitespace-nowrap font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change">Đi chơi</a>
+          <a href="../danh-sach-san-pham/DanhSachSanPham.html?dip=cong-so" class="whitespace-nowrap font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change">Công sở</a>
+          <a href="../danh-sach-san-pham/DanhSachSanPham.html?loai=vay" class="whitespace-nowrap font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Váy &amp; Đầm</a>
+          <a href="../danh-sach-san-pham/DanhSachSanPham.html?loai=ao" class="whitespace-nowrap font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Áo &amp; Blazer</a>
+          <a href="../danh-sach-san-pham/DanhSachSanPham.html?loai=quan" class="whitespace-nowrap font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Quần</a>
+          <a href="../danh-sach-san-pham/DanhSachSanPham.html?loai=phu-kien" class="whitespace-nowrap font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Phụ kiện</a>
+          <a href="../thu-do-ai/ThuDoAI.html" class="whitespace-nowrap font-label text-label-lg text-light-on-surface-variant hover:text-light-primary whitespace-nowrap">Thử đồ avatar</a>
+        </nav>
+      </div>
+
+      <div class="flex items-center gap-2 sm:gap-3">
+        <form action="../danh-sach-san-pham/DanhSachSanPham.html" class="hidden md:block w-56">
+          <label class="relative flex items-center w-full" data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon">
+            <span class="sr-only">Tìm kiếm trang phục</span>
+            <span class="material-symbols-outlined text-[18px] text-light-outline absolute left-3.5 pointer-events-none" aria-hidden="true">search</span>
+            <input type="search" name="q" placeholder="Tìm váy linen, blazer..." class="w-full min-h-[40px] pl-10 pr-4 py-1.5 rounded-full bg-light-surface-container-low border border-light-outline-variant font-body text-body-sm text-light-on-surface placeholder:text-light-outline focus:bg-light-surface-container-lowest focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+          </label>
+        </form>
+        <button type="button" id="account-btn" aria-label="Tài khoản" class="inline-flex items-center justify-center w-11 h-11 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:border-light-primary hover:text-light-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">person</span>
+        </button>
+        <a href="../gio-hang-thanh-toan/GioHangThanhToan.html" aria-label="Giỏ hàng" class="relative inline-flex items-center justify-center w-11 h-11 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:border-light-primary hover:text-light-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">shopping_bag</span>
+          <span class="cart-badge hidden absolute -top-1 -right-1 min-w-[20px] h-5 px-1 rounded-full bg-light-primary text-light-on-primary font-mono text-label-sm flex items-center justify-center tabular-nums">0</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <nav id="mobile-nav" aria-label="Danh mục di động" class="hidden xl:hidden border-t border-light-outline-variant bg-light-surface-container-low px-4 py-4">
+      <form action="../danh-sach-san-pham/DanhSachSanPham.html" class="md:hidden mb-3"><input type="search" name="q" aria-label="Tìm kiếm trang phục" placeholder="Tìm váy linen, blazer..." class="w-full min-h-[44px] px-4 rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md"></form>
+      <div class="grid grid-cols-2 gap-2">
+        <a href="../danh-sach-san-pham/DanhSachSanPham.html?dip=hang-ngay" class="px-3 py-2.5 rounded bg-light-surface-container-lowest font-label text-label-md text-light-on-surface">Hằng ngày</a>
+        <a href="../danh-sach-san-pham/DanhSachSanPham.html?dip=di-choi" class="px-3 py-2.5 rounded bg-light-surface-container-lowest font-label text-label-md text-light-on-surface">Đi chơi</a>
+        <a href="../danh-sach-san-pham/DanhSachSanPham.html?dip=cong-so" class="px-3 py-2.5 rounded bg-light-surface-container-lowest font-label text-label-md text-light-on-surface">Công sở</a>
+        <a href="../danh-sach-san-pham/DanhSachSanPham.html?loai=vay" class="px-3 py-2.5 rounded bg-light-surface-container-lowest font-label text-label-md text-light-on-surface">Váy &amp; Đầm</a>
+        <a href="../danh-sach-san-pham/DanhSachSanPham.html?loai=ao" class="px-3 py-2.5 rounded bg-light-surface-container-lowest font-label text-label-md text-light-on-surface">Áo &amp; Blazer</a>
+        <a href="../danh-sach-san-pham/DanhSachSanPham.html?loai=quan" class="px-3 py-2.5 rounded bg-light-surface-container-lowest font-label text-label-md text-light-on-surface">Quần</a>
+        <a href="../danh-sach-san-pham/DanhSachSanPham.html?loai=phu-kien" class="px-3 py-2.5 rounded bg-light-surface-container-lowest font-label text-label-md text-light-on-surface">Phụ kiện</a>
+        <a href="../danh-sach-san-pham/DanhSachSanPham.html" class="px-3 py-2.5 rounded bg-light-surface-container-lowest font-label text-label-md text-light-on-surface">Tất cả sản phẩm</a>
+        <a href="../thu-do-ai/ThuDoAI.html" class="px-3 py-2.5 rounded bg-light-secondary-container font-label text-label-md text-light-on-secondary-container">Thử đồ avatar</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-1 max-w-[860px] w-full mx-auto px-4 lg:px-6 py-10 flex flex-col gap-6">
+    <h1 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">Chính sách &amp; Hỗ trợ</h1>
+    <p class="p-4 rounded-lg bg-light-surface-container-low border border-light-outline-variant font-body text-body-sm text-light-on-surface-variant">Đây là bản demo: nội dung dưới đây là chính sách mẫu, chủ shop cần xác nhận điều khoản thật trước khi bán hàng.</p>
+      <section id="doi-tra" class="scroll-mt-24 p-6 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-3">
+        <h2 class="font-headline text-headline-sm text-light-on-surface">Đổi trả 30 ngày</h2>
+        <p class="font-body text-body-md text-light-on-surface-variant text-pretty">Bạn có 30 ngày kể từ khi nhận hàng để đổi kích cỡ hoặc hoàn trả nếu form dáng chưa vừa ý. Đổi kích cỡ được miễn phí.</p>
+        <p class="font-body text-body-md text-light-on-surface-variant text-pretty">Vui lòng giữ nguyên tem mác và chưa giặt sản phẩm. Để được hỗ trợ, gửi mã đơn kèm ảnh sản phẩm tới <a class="text-light-primary underline" href="mailto:hello@mirafit.vn">hello@mirafit.vn</a>.</p>
+      </section>
+
+      <section id="kich-co" class="scroll-mt-24 p-6 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-3">
+        <h2 class="font-headline text-headline-sm text-light-on-surface">Chọn kích cỡ</h2>
+        <p class="font-body text-body-md text-light-on-surface-variant text-pretty">Mỗi trang sản phẩm có bảng kích cỡ theo ngực, eo, hông và cân nặng. Nếu số đo nằm giữa hai cỡ, bạn nên chọn cỡ lớn hơn. <a class="text-light-primary underline" href="../chi-tiet-san-pham/ChiTietSanPham.html?id=dam-linen#bang-size">Xem bảng kích cỡ</a>.</p>
+      </section>
+
+      <section id="van-chuyen" class="scroll-mt-24 p-6 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-3">
+        <h2 class="font-headline text-headline-sm text-light-on-surface">Vận chuyển</h2>
+        <p class="font-body text-body-md text-light-on-surface-variant text-pretty">Phí giao hàng tiêu chuẩn 30.000₫. Miễn phí giao hàng cho đơn từ 1.000.000₫.</p>
+      </section>
+
+      <section id="thanh-toan" class="scroll-mt-24 p-6 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-3">
+        <h2 class="font-headline text-headline-sm text-light-on-surface">Thanh toán</h2>
+        <p class="font-body text-body-md text-light-on-surface-variant text-pretty">Hỗ trợ thanh toán khi nhận hàng (COD), chuyển khoản QR và ví MoMo. Bản demo chưa thu tiền thật.</p>
+      </section>
+
+      <section id="theo-doi-don" class="scroll-mt-24 p-6 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-3">
+        <h2 class="font-headline text-headline-sm text-light-on-surface">Theo dõi đơn hàng</h2>
+        <p class="font-body text-body-md text-light-on-surface-variant text-pretty">Bản demo chưa có tra cứu đơn tự động. Bạn có thể gửi mã đơn (dạng #MU-123456) tới <a class="text-light-primary underline" href="mailto:hello@mirafit.vn">hello@mirafit.vn</a> để được cập nhật tình trạng.</p>
+      </section>
+
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="bg-light-surface-container-low border-t border-light-outline-variant mt-auto">
+    <div class="max-w-[1280px] mx-auto px-4 lg:px-6 py-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+      <div class="flex flex-col gap-3">
+        <span class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">MIRA FIT</span>
+        <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+          Thời trang nữ Gen Z tối giản kèm phòng thử đồ avatar để xem trước cách phối đồ.
+        </p>
+      </div>
+      <div class="flex flex-col gap-2">
+        <h3 class="font-title text-title-sm text-light-on-surface" data-design-text-token="title-sm">Khám phá</h3>
+        <a href="../danh-sach-san-pham/DanhSachSanPham.html?dip=hang-ngay" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Trang phục Hằng ngày</a>
+        <a href="../danh-sach-san-pham/DanhSachSanPham.html?dip=di-choi" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Trang phục Đi chơi</a>
+        <a href="../danh-sach-san-pham/DanhSachSanPham.html?dip=cong-so" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Trang phục Công sở</a>
+        <a href="../thu-do-ai/ThuDoAI.html" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Thử đồ avatar</a>
+      </div>
+      <div class="flex flex-col gap-2">
+        <h3 class="font-title text-title-sm text-light-on-surface" data-design-text-token="title-sm">Hỗ trợ khách hàng</h3>
+        <a href="../chi-tiet-san-pham/ChiTietSanPham.html?id=dam-linen#bang-size" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Bảng quy đổi kích cỡ</a>
+        <a href="../chinh-sach/ChinhSach.html#doi-tra" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Chính sách đổi trả 30 ngày</a>
+        <a href="../chinh-sach/ChinhSach.html#theo-doi-don" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Theo dõi đơn hàng</a>
+      </div>
+      <div class="flex flex-col gap-2">
+        <h3 class="font-title text-title-sm text-light-on-surface" data-design-text-token="title-sm">Kết nối</h3>
+        <a href="#" data-social class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Instagram @mirafit.vn</a>
+        <a href="#" data-social class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">TikTok @mirafit.studio</a>
+        <a href="mailto:hello@mirafit.vn" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">hello@mirafit.vn</a>
+      </div>
+    </div>
+    <div class="border-t border-light-outline-variant py-4 px-4 lg:px-6 text-center">
+      <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">© 2026 MIRA FIT. Thiết kế dành cho trải nghiệm thử đồ trực tuyến.</p>
+    </div>
+  </footer>
+
+  <div id="account" class="hidden fixed inset-0 z-50 bg-light-on-surface/40 flex justify-end">
+    <div role="dialog" aria-modal="true" aria-labelledby="account-title" class="w-full max-w-sm h-full overflow-y-auto bg-light-surface p-6 flex flex-col gap-5">
+      <div class="flex items-center justify-between"><h2 id="account-title" class="font-headline text-headline-sm">Tài khoản</h2><button type="button" id="account-close" aria-label="Đóng" class="w-11 h-11 rounded-full border border-light-outline-variant"><span class="material-symbols-outlined text-[20px]">close</span></button></div>
+      <div id="account-body" class="flex flex-col gap-5"></div>
+    </div>
+  </div>
+    <script src="../assets/data.js"></script>
+  <script src="../assets/custom.js"></script>
+  <script src="../assets/app.js"></script>
+  <script src="../assets/chatbot.js"></script>
+</body></html>

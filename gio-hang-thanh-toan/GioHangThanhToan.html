@@ -1,0 +1,390 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Giỏ hàng &amp; Thanh toán — MIRA FIT</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#7E0F31',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#9E2A47',
+        'light-on-primary-container': '#FFBAC3',
+        'light-secondary': '#7D5449',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEC8BA',
+        'light-on-secondary-container': '#7A5247',
+        'light-tertiary': '#004A27',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#006437',
+        'light-on-tertiary-container': '#8BDEA5',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF9F3',
+        'light-on-background': '#1C1C18',
+        'light-surface': '#FDF9F3',
+        'light-surface-dim': '#DDDAD4',
+        'light-surface-bright': '#FDF9F3',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3ED',
+        'light-surface-container': '#F1EDE7',
+        'light-surface-container-high': '#EBE8E2',
+        'light-surface-container-highest': '#E6E2DC',
+        'light-on-surface': '#1C1C18',
+        'light-surface-variant': '#FADBDE',
+        'light-on-surface-variant': '#574144',
+        'light-outline': '#8A7174',
+        'light-outline-variant': '#DDBFC2',
+        'light-inverse-surface': '#31302D',
+        'light-inverse-on-surface': '#F4F0EA',
+        'light-inverse-primary': '#FFB2BC',
+        'dark-primary': '#FFB2BC',
+        'dark-on-primary': '#670024',
+        'dark-primary-container': '#9E2A47',
+        'dark-on-primary-container': '#FFBAC3',
+        'dark-secondary': '#EFBAAC',
+        'dark-on-secondary': '#49281E',
+        'dark-secondary-container': '#623D33',
+        'dark-on-secondary-container': '#DCA99C',
+        'dark-tertiary': '#85D8A0',
+        'dark-on-tertiary': '#00391D',
+        'dark-tertiary-container': '#006437',
+        'dark-on-tertiary-container': '#8BDEA5',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141310',
+        'dark-on-background': '#E6E2DC',
+        'dark-surface': '#141310',
+        'dark-surface-dim': '#141310',
+        'dark-surface-bright': '#3A3935',
+        'dark-surface-container-lowest': '#0F0E0B',
+        'dark-surface-container-low': '#1C1C18',
+        'dark-surface-container': '#20201C',
+        'dark-surface-container-high': '#2B2A26',
+        'dark-surface-container-highest': '#363531',
+        'dark-on-surface': '#E6E2DC',
+        'dark-surface-variant': '#574144',
+        'dark-on-surface-variant': '#DDBFC2',
+        'dark-outline': '#A58A8D',
+        'dark-outline-variant': '#574144',
+        'dark-inverse-surface': '#E6E2DC',
+        'dark-inverse-on-surface': '#31302D',
+        'dark-inverse-primary': '#A9324F',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Radio Canada Big"', 'sans-serif'],
+        'headline': ['"Radio Canada Big"', 'sans-serif'],
+        'title': ['"Alata"', 'sans-serif'],
+        'body': ['"Alata"', 'sans-serif'],
+        'label': ['"Alata"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-1px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Radio+Canada+Big:wght@500;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-screen flex flex-col">
+
+  <!-- Shared Header -->
+  <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+    <div class="max-w-[1280px] mx-auto px-4 lg:px-6 h-[72px] flex items-center justify-between gap-4">
+      <div class="flex items-center gap-6">
+        <button id="mobile-menu-btn" type="button" aria-label="Mở menu danh mục" aria-expanded="false" aria-controls="mobile-nav" class="xl:hidden inline-flex items-center justify-center w-11 h-11 rounded-full border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+        </button>
+        <a href="../trang-chu/TrangChu.html" class="flex items-center gap-2 shrink-0">
+          <span class="w-3 h-3 rounded-full bg-light-primary inline-block" aria-hidden="true"></span>
+          <span class="font-headline text-headline-sm text-light-on-surface tracking-tight" data-design-text-token="headline-sm">MIRA FIT</span>
+        </a>
+        <nav aria-label="Danh mục chính" class="hidden xl:flex items-center gap-4">
+          <a href="../danh-sach-san-pham/DanhSachSanPham.html?dip=hang-ngay" class="whitespace-nowrap font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change">Hằng ngày</a>
+          <a href="../danh-sach-san-pham/DanhSachSanPham.html?dip=di-choi" class="whitespace-nowrap font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change">Đi chơi</a>
+          <a href="../danh-sach-san-pham/DanhSachSanPham.html?dip=cong-so" class="whitespace-nowrap font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change">Công sở</a>
+          <a href="../danh-sach-san-pham/DanhSachSanPham.html?loai=vay" class="whitespace-nowrap font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Váy &amp; Đầm</a>
+          <a href="../danh-sach-san-pham/DanhSachSanPham.html?loai=ao" class="whitespace-nowrap font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Áo &amp; Blazer</a>
+          <a href="../danh-sach-san-pham/DanhSachSanPham.html?loai=quan" class="whitespace-nowrap font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Quần</a>
+          <a href="../danh-sach-san-pham/DanhSachSanPham.html?loai=phu-kien" class="whitespace-nowrap font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Phụ kiện</a>
+          <a href="../thu-do-ai/ThuDoAI.html" class="whitespace-nowrap font-label text-label-lg text-light-on-surface-variant hover:text-light-primary whitespace-nowrap">Thử đồ avatar</a>
+        </nav>
+      </div>
+
+      <div class="flex items-center gap-2 sm:gap-3">
+        <form action="../danh-sach-san-pham/DanhSachSanPham.html" class="hidden md:block w-56">
+          <label class="relative flex items-center w-full" data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon">
+            <span class="sr-only">Tìm kiếm trang phục</span>
+            <span class="material-symbols-outlined text-[18px] text-light-outline absolute left-3.5 pointer-events-none" aria-hidden="true">search</span>
+            <input type="search" name="q" placeholder="Tìm váy linen, blazer..." class="w-full min-h-[40px] pl-10 pr-4 py-1.5 rounded-full bg-light-surface-container-low border border-light-outline-variant font-body text-body-sm text-light-on-surface placeholder:text-light-outline focus:bg-light-surface-container-lowest focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+          </label>
+        </form>
+        <button type="button" id="account-btn" aria-label="Tài khoản" class="inline-flex items-center justify-center w-11 h-11 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:border-light-primary hover:text-light-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">person</span>
+        </button>
+        <a href="../gio-hang-thanh-toan/GioHangThanhToan.html" aria-label="Giỏ hàng" class="relative inline-flex items-center justify-center w-11 h-11 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:border-light-primary hover:text-light-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">shopping_bag</span>
+          <span class="cart-badge hidden absolute -top-1 -right-1 min-w-[20px] h-5 px-1 rounded-full bg-light-primary text-light-on-primary font-mono text-label-sm flex items-center justify-center tabular-nums">0</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <nav id="mobile-nav" aria-label="Danh mục di động" class="hidden xl:hidden border-t border-light-outline-variant bg-light-surface-container-low px-4 py-4">
+      <form action="../danh-sach-san-pham/DanhSachSanPham.html" class="md:hidden mb-3"><input type="search" name="q" aria-label="Tìm kiếm trang phục" placeholder="Tìm váy linen, blazer..." class="w-full min-h-[44px] px-4 rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md"></form>
+      <div class="grid grid-cols-2 gap-2">
+        <a href="../danh-sach-san-pham/DanhSachSanPham.html?dip=hang-ngay" class="px-3 py-2.5 rounded bg-light-surface-container-lowest font-label text-label-md text-light-on-surface">Hằng ngày</a>
+        <a href="../danh-sach-san-pham/DanhSachSanPham.html?dip=di-choi" class="px-3 py-2.5 rounded bg-light-surface-container-lowest font-label text-label-md text-light-on-surface">Đi chơi</a>
+        <a href="../danh-sach-san-pham/DanhSachSanPham.html?dip=cong-so" class="px-3 py-2.5 rounded bg-light-surface-container-lowest font-label text-label-md text-light-on-surface">Công sở</a>
+        <a href="../danh-sach-san-pham/DanhSachSanPham.html?loai=vay" class="px-3 py-2.5 rounded bg-light-surface-container-lowest font-label text-label-md text-light-on-surface">Váy &amp; Đầm</a>
+        <a href="../danh-sach-san-pham/DanhSachSanPham.html?loai=ao" class="px-3 py-2.5 rounded bg-light-surface-container-lowest font-label text-label-md text-light-on-surface">Áo &amp; Blazer</a>
+        <a href="../danh-sach-san-pham/DanhSachSanPham.html?loai=quan" class="px-3 py-2.5 rounded bg-light-surface-container-lowest font-label text-label-md text-light-on-surface">Quần</a>
+        <a href="../danh-sach-san-pham/DanhSachSanPham.html?loai=phu-kien" class="px-3 py-2.5 rounded bg-light-surface-container-lowest font-label text-label-md text-light-on-surface">Phụ kiện</a>
+        <a href="../danh-sach-san-pham/DanhSachSanPham.html" class="px-3 py-2.5 rounded bg-light-surface-container-lowest font-label text-label-md text-light-on-surface">Tất cả sản phẩm</a>
+        <a href="../thu-do-ai/ThuDoAI.html" class="px-3 py-2.5 rounded bg-light-secondary-container font-label text-label-md text-light-on-secondary-container">Thử đồ avatar</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-1 max-w-[1280px] w-full mx-auto px-4 lg:px-6 py-8">
+    <div class="flex flex-wrap items-center justify-between gap-4 pb-6 border-b border-light-outline-variant">
+      <h1 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Giỏ hàng &amp; Thanh toán</h1>
+      <button id="toggle-empty-demo" type="button" class="px-4 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-low font-label text-label-sm text-light-on-surface hover:border-light-primary">
+        Xem trạng thái giỏ trống
+      </button>
+    </div>
+
+    <!-- Active Cart & Checkout Layout -->
+    <div id="cart-content" class="pt-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <!-- Left: Cart Items + Shipping Form -->
+      <div class="lg:col-span-7 flex flex-col gap-6">
+        <section class="flex flex-col gap-4">
+          <h2 class="font-title text-title-lg text-light-on-surface">Sản phẩm đã chọn (<span id="item-count">0</span>)</h2>
+          <div id="cart-items" class="flex flex-col gap-4"></div>
+        </section>
+
+        <!-- Shipping & Payment Form -->
+        <section id="ship-form" class="p-6 rounded-lg bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-4">
+          <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Thông tin giao hàng</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Họ và tên</span>
+              <input id="f-name" autocomplete="name" placeholder="Nguyễn Minh Anh" type="text" class="w-full min-h-[44px] px-4 py-2 rounded bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-light-primary">
+            </label>
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Số điện thoại</span>
+              <input id="f-phone" autocomplete="tel" placeholder="0908 123 456" type="tel" inputmode="numeric" class="w-full min-h-[44px] px-4 py-2 rounded bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-light-primary">
+            </label>
+          </div>
+          <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Địa chỉ nhận hàng</span>
+            <input id="f-addr" autocomplete="street-address" placeholder="Số nhà, đường, phường, tỉnh/thành" type="text" class="w-full min-h-[44px] px-4 py-2 rounded bg-light-surface-container-lowest border border-light-outline-variant font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-light-primary">
+          </label>
+
+          <p id="form-error" role="alert" class="hidden px-4 py-2.5 rounded bg-light-error-container text-light-on-error-container font-body text-body-sm"></p>
+
+          <div class="flex flex-col gap-2 pt-2">
+            <span class="font-label text-label-md text-light-on-surface">Phương thức thanh toán</span>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+              <label class="flex items-center gap-2 p-3 rounded border-2 border-light-primary bg-light-surface-container-lowest cursor-pointer">
+                <input type="radio" name="pay" checked class="text-light-primary focus:ring-light-primary">
+                <span class="font-label text-label-md text-light-on-surface">COD (Khi nhận)</span>
+              </label>
+              <label class="flex items-center gap-2 p-3 rounded border border-light-outline-variant bg-light-surface-container-lowest cursor-pointer">
+                <input type="radio" name="pay" class="text-light-primary focus:ring-light-primary">
+                <span class="font-label text-label-md text-light-on-surface">Chuyển khoản QR</span>
+              </label>
+              <label class="flex items-center gap-2 p-3 rounded border border-light-outline-variant bg-light-surface-container-lowest cursor-pointer">
+                <input type="radio" name="pay" class="text-light-primary focus:ring-light-primary">
+                <span class="font-label text-label-md text-light-on-surface">Ví MoMo</span>
+              </label>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- Right: Order Summary -->
+      <aside class="lg:col-span-5 p-6 rounded-xl bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-5 lg:sticky lg:top-24">
+        <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Tóm tắt đơn hàng</h2>
+
+        <div class="flex flex-col gap-3 border-b border-light-outline-variant pb-4 font-body text-body-md">
+          <div class="flex items-center justify-between">
+            <span class="text-light-on-surface-variant">Tạm tính</span>
+            <span id="subtotal-val" class="font-mono text-mono-md text-light-on-surface tabular-nums">1.640.000₫</span>
+          </div>
+          <div class="flex items-center justify-between">
+            <span class="text-light-on-surface-variant">Phí giao hàng tiêu chuẩn</span>
+            <span id="ship-val" class="font-mono text-mono-md text-light-tertiary">Miễn phí</span>
+          </div>
+          <p id="ship-note" class="font-body text-body-sm text-light-on-surface-variant"></p>
+        </div>
+
+        <div class="flex items-center justify-between">
+          <span class="font-title text-title-lg text-light-on-surface">Tổng thanh toán</span>
+          <span id="total-val" class="font-mono text-headline-sm text-light-primary tabular-nums">1.640.000₫</span>
+        </div>
+
+        <button id="place-order-btn" type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full min-h-[48px] px-6 py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Tiến hành thanh toán</span>
+        </button>
+
+        <a href="../danh-sach-san-pham/DanhSachSanPham.html" class="w-full min-h-[48px] rounded-full border border-light-outline-variant font-label text-label-lg inline-flex items-center justify-center hover:border-light-primary">Tiếp tục mua sắm</a>
+
+        <p class="font-body text-body-sm text-light-on-surface-variant text-center text-balance">
+          Hỗ trợ đổi kích cỡ miễn phí trong 30 ngày kể từ khi nhận hàng.
+        </p>
+      </aside>
+    </div>
+
+    <div id="order-success" role="status" class="hidden my-10 p-10 rounded-xl bg-light-tertiary-container text-light-on-primary text-center flex-col items-center gap-3"><span class="material-symbols-outlined text-[44px]">check_circle</span><h2 class="font-headline text-headline-md">Đặt hàng mô phỏng thành công</h2><p class="font-body text-body-md" id="order-text"></p><p class="font-body text-body-sm">Bản demo: chưa thu tiền, chưa gửi tin nhắn và không tạo đơn thật.</p><a href="../trang-chu/TrangChu.html" class="mt-2 min-h-[44px] px-6 py-2.5 rounded-full bg-light-surface text-light-on-surface font-label text-label-lg inline-flex items-center">Về trang chủ</a></div>
+
+    <!-- Empty Cart State -->
+    <div id="empty-cart" class="hidden my-10 p-12 rounded-xl bg-light-surface-container-low border border-light-outline-variant text-center flex flex-col items-center gap-4">
+      <span class="material-symbols-outlined text-[44px] text-light-outline" aria-hidden="true">shopping_bag</span>
+      <h2 class="font-headline text-headline-md text-light-on-surface">Giỏ hàng của bạn đang trống</h2>
+      <p class="font-body text-body-md text-light-on-surface-variant max-w-md">Hãy khám phá bộ sưu tập mới hoặc thử trang phục trên avatar để tìm món đồ ưng ý.</p>
+      <div class="flex flex-wrap justify-center gap-3 pt-2">
+        <a href="../danh-sach-san-pham/DanhSachSanPham.html" class="min-h-[44px] px-6 py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg inline-flex items-center">Khám phá sản phẩm</a>
+        <button id="restore-cart-btn" type="button" class="min-h-[44px] px-6 py-2.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-lg text-light-on-surface">Khôi phục giỏ mẫu</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="bg-light-surface-container-low border-t border-light-outline-variant mt-auto">
+    <div class="max-w-[1280px] mx-auto px-4 lg:px-6 py-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+      <div class="flex flex-col gap-3">
+        <span class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">MIRA FIT</span>
+        <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+          Thời trang nữ Gen Z tối giản kèm phòng thử đồ avatar để xem trước cách phối đồ.
+        </p>
+      </div>
+      <div class="flex flex-col gap-2">
+        <h3 class="font-title text-title-sm text-light-on-surface" data-design-text-token="title-sm">Khám phá</h3>
+        <a href="../danh-sach-san-pham/DanhSachSanPham.html?dip=hang-ngay" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Trang phục Hằng ngày</a>
+        <a href="../danh-sach-san-pham/DanhSachSanPham.html?dip=di-choi" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Trang phục Đi chơi</a>
+        <a href="../danh-sach-san-pham/DanhSachSanPham.html?dip=cong-so" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Trang phục Công sở</a>
+        <a href="../thu-do-ai/ThuDoAI.html" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Thử đồ avatar</a>
+      </div>
+      <div class="flex flex-col gap-2">
+        <h3 class="font-title text-title-sm text-light-on-surface" data-design-text-token="title-sm">Hỗ trợ khách hàng</h3>
+        <a href="../chi-tiet-san-pham/ChiTietSanPham.html?id=dam-linen#bang-size" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Bảng quy đổi kích cỡ</a>
+        <a href="../chinh-sach/ChinhSach.html#doi-tra" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Chính sách đổi trả 30 ngày</a>
+        <a href="../chinh-sach/ChinhSach.html#theo-doi-don" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Theo dõi đơn hàng</a>
+      </div>
+      <div class="flex flex-col gap-2">
+        <h3 class="font-title text-title-sm text-light-on-surface" data-design-text-token="title-sm">Kết nối</h3>
+        <a href="#" data-social class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Instagram @mirafit.vn</a>
+        <a href="#" data-social class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">TikTok @mirafit.studio</a>
+        <a href="mailto:hello@mirafit.vn" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">hello@mirafit.vn</a>
+      </div>
+    </div>
+    <div class="border-t border-light-outline-variant py-4 px-4 lg:px-6 text-center">
+      <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">© 2026 MIRA FIT. Thiết kế dành cho trải nghiệm thử đồ trực tuyến.</p>
+    </div>
+  </footer>
+
+  <div id="account" class="hidden fixed inset-0 z-50 bg-light-on-surface/40 flex justify-end">
+    <div role="dialog" aria-modal="true" aria-labelledby="account-title" class="w-full max-w-sm h-full overflow-y-auto bg-light-surface p-6 flex flex-col gap-5">
+      <div class="flex items-center justify-between"><h2 id="account-title" class="font-headline text-headline-sm">Tài khoản</h2><button type="button" id="account-close" aria-label="Đóng" class="w-11 h-11 rounded-full border border-light-outline-variant"><span class="material-symbols-outlined text-[20px]">close</span></button></div>
+      <div id="account-body" class="flex flex-col gap-5"></div>
+    </div>
+  </div>
+  <script src="../assets/data.js"></script>
+  <script src="../assets/custom.js"></script>
+  <script src="../assets/app.js"></script>
+  <script>
+const FEE=30000, FREE=1000000;
+function render(){
+  const c=getCart(), empty=!c.length;
+  $('#cart-content').classList.toggle('hidden',empty); $('#empty-cart').classList.toggle('hidden',!empty);
+  $('#item-count').textContent=c.reduce((a,i)=>a+i.qty,0);
+  $('#cart-items').innerHTML=c.map((i,n)=>{const p=byId(i.id); const url=`${URLS.item}?id=${p.id}`; return `<article data-n="${n}" class="p-4 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex gap-4 items-start">
+    <a href="${url}" class="w-24 shrink-0">${pimg(p,i.color,'w-24 aspect-[3/4] rounded-md bg-light-surface-container-low').replace('p-6','p-2')}</a>
+    <div class="flex-1 min-w-0 flex flex-col gap-3"><div class="flex items-start justify-between gap-2"><div><a href="${url}" class="font-title text-title-md hover:text-light-primary">${p.name}</a><p class="font-body text-body-sm text-light-on-surface-variant mt-0.5">Màu: ${COLORS[i.color].n} · ${i.size==='Một cỡ'?i.size:'Cỡ: '+i.size}</p><p class="font-body text-body-sm text-light-on-surface-variant">Đơn giá: ${vnd(p.price)}</p></div>
+    <button type="button" data-act="remove" aria-label="Xóa ${p.name}" class="w-11 h-11 shrink-0 rounded-full flex items-center justify-center text-light-on-surface-variant hover:text-light-error hover:bg-light-error-container"><span class="material-symbols-outlined text-[18px]">delete</span></button></div>
+    <div class="flex flex-wrap items-center justify-between gap-3"><div class="inline-flex items-center rounded-full border border-light-outline-variant bg-light-surface-container-low"><button type="button" data-act="minus" aria-label="Giảm số lượng" ${i.qty<=1?'disabled':''} class="w-11 h-11 disabled:opacity-30">−</button><span class="px-3 font-mono text-mono-md tabular-nums">${i.qty}</span><button type="button" data-act="plus" aria-label="Tăng số lượng" ${i.qty>=10?'disabled':''} class="w-11 h-11 disabled:opacity-30">+</button></div><span class="font-mono text-mono-md text-light-primary tabular-nums">${vnd(p.price*i.qty)}</span></div></div></article>`;}).join('');
+  const sum=c.reduce((a,i)=>a+byId(i.id).price*i.qty,0), fee=sum>=FREE||empty?0:FEE;
+  $('#subtotal-val').textContent=vnd(sum); $('#ship-val').textContent=fee?vnd(fee):'Miễn phí'; $('#total-val').textContent=vnd(sum+fee);
+  $('#ship-note').textContent=fee?`Phí mẫu. Mua thêm ${vnd(FREE-sum)} để được miễn phí giao hàng.`:'Phí mẫu: miễn phí cho đơn từ 1.000.000₫.';
+}
+$('#cart-items').addEventListener('click',e=>{const b=e.target.closest('[data-act]'); if(!b)return; const n=+b.closest('[data-n]').dataset.n, c=getCart(), a=b.dataset.act;
+  if(a==='remove'){c.splice(n,1); toast('Đã xóa sản phẩm khỏi giỏ.');} else c[n].qty=Math.min(10,Math.max(1,c[n].qty+(a==='plus'?1:-1)));
+  setCart(c); render();});
+$$('input[name="pay"]').forEach(r=>r.addEventListener('change',()=>$$('input[name="pay"]').forEach(x=>{const l=x.closest('label'); l.classList.toggle('border-2',x.checked); l.classList.toggle('border-light-primary',x.checked); l.classList.toggle('border',!x.checked); l.classList.toggle('border-light-outline-variant',!x.checked);})));
+$('#place-order-btn').addEventListener('click',function(){
+  const name=$('#f-name').value.trim(), phone=$('#f-phone').value.replace(/[\s.]/g,''), addr=$('#f-addr').value.trim();
+  const bad=name.length<2?['#f-name','Vui lòng nhập họ và tên.']:!/^(0|\+84)\d{9}$/.test(phone)?['#f-phone','Số điện thoại cần có dạng 10 chữ số, ví dụ 0908 123 456.']:addr.length<8?['#f-addr','Vui lòng nhập địa chỉ nhận hàng đầy đủ.']:null;
+  const err=$('#form-error'); err.classList.toggle('hidden',!bad);
+  if(bad){err.textContent=bad[1]; $(bad[0]).focus(); $(bad[0]).scrollIntoView({block:'center'}); toast(bad[1],'error'); return;}
+  this.disabled=true; this.textContent='Đang xử lý…';
+  setTimeout(()=>{ $('#order-text').textContent=`Cảm ơn ${name}! Mã đơn mẫu #MU-${Date.now().toString().slice(-6)} · Tổng ${$('#total-val').textContent}.`; setCart([]); $('#cart-content').classList.add('hidden'); $('#toggle-empty-demo').classList.add('hidden'); $('#order-success').classList.replace('hidden','flex'); scrollTo(0,0); },900);
+});
+let demo=false;
+$('#toggle-empty-demo').addEventListener('click',function(){demo=!demo; if(demo){$('#cart-content').classList.add('hidden'); $('#empty-cart').classList.remove('hidden');} else render(); this.textContent=demo?'Quay lại giỏ hàng':'Xem trạng thái giỏ trống';});
+$('#restore-cart-btn').addEventListener('click',()=>{if(!getCart().length) setCart(SAMPLE_CART); demo=false; $('#toggle-empty-demo').textContent='Xem trạng thái giỏ trống'; render(); toast('Đã khôi phục giỏ hàng.');});
+render();
+
+  </script>
+  <script src="../assets/chatbot.js"></script>
+</body></html>
